@@ -6,7 +6,8 @@ One notation is used across the book. New symbols are added here when a session 
 
 - A bar marks a phasor: $\bar V = V e^{j\theta}$. The same letter without a bar is its rms magnitude.
 - An asterisk marks the complex conjugate.
-- Voltages are line-to-line rms values and powers are three-phase totals, unless stated otherwise.
+- Session 1 uses simple two-wire circuits, where $V$ is the voltage between the two wires.
+- From Session 3 on, voltages are line-to-line rms values and powers are three-phase totals, unless stated otherwise.
 - Angles in equations are in radians. Text may quote degrees.
 - Reactive power is positive when an inductive load absorbs it.
 - $\Delta$ marks a change from an operating point. The subscript 0 marks the nominal or initial value.
@@ -21,6 +22,8 @@ One notation is used across the book. New symbols are added here when a session 
 | $P$, $Q$ | Active and reactive power, three-phase | MW, Mvar |
 | $\bar S$ | Complex power, $\bar S = P + jQ$ | MVA |
 | $\cos\varphi$ | Power factor | – |
+| $E$ | Electrical energy | J, kWh |
+| $t$ | Time | s, h |
 | $\theta_i$ | Voltage angle at bus $i$ | rad |
 | $\delta$ | Angle difference across a line, $\delta = \theta_1 - \theta_2$ | rad |
 | $R$, $X$ | Series resistance and reactance per phase | Ω |

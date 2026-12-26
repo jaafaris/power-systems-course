@@ -6,9 +6,19 @@ parts:
       - file: module-1/index
         sections:
           - file: module-1/session-01
+            sections:
+              - file: module-1/session-01/lesson-1
+              - file: module-1/session-01/lesson-2
+              - file: module-1/session-01/lesson-3
+              - file: module-1/session-01/lesson-4
+              - file: module-1/session-01/lesson-5
+              - file: module-1/session-01/lesson-6
+              - file: module-1/session-01/lesson-7
+              - file: module-1/session-01/lesson-8
           - file: module-1/session-02
           - file: module-1/session-03
           - file: module-1/session-04
+          - file: module-1/project
       - file: module-2/index
         sections:
           - file: module-2/session-05

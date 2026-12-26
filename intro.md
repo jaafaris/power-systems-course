@@ -2,7 +2,7 @@
 
 From classical power networks to cyber-physical smart grids, in 40 one-hour sessions across seven modules.
 
-Start with [Session 1: Power System Architecture and Operating Principles](module-1/session-01.md).
+Start with [Session 1: Power System Architecture and Operating Principles](module-1/session-01.md). It begins from zero: you need only high-school algebra.
 
 ## Course information
 
@@ -11,10 +11,10 @@ Start with [Session 1: Power System Architecture and Operating Principles](modul
 | Duration | 40 hours |
 | Sessions | 40 × 60 minutes |
 | Independent practice | 2–3 hours per session |
-| Level | Advanced undergraduate / graduate |
+| Level | From beginner to graduate |
 | Language | English |
 | Approach | Mathematical, conceptual and application-oriented |
-| Prerequisites | Electrical circuits, linear algebra, differential equations and basic control theory |
+| Prerequisites | High-school algebra. Other mathematics is taught when it is first needed |
 | Software | Python with pandapower (power flow, faults) and ANDES (dynamics) |
 
 ## Course overview

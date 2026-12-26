@@ -1,0 +1,8 @@
+jupyter-book==1.0.4.post1
+# Later theme versions show a second search bar with this Jupyter Book release.
+sphinx-book-theme==1.1.4
+pydata-sphinx-theme==0.15.4
+sphinxcontrib-bibtex>=2.6
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8

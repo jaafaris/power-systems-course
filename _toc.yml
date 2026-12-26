@@ -1,0 +1,63 @@
+format: jb-book
+root: intro
+parts:
+  - caption: Course Modules
+    chapters:
+      - file: module-1/index
+        sections:
+          - file: module-1/session-01
+          - file: module-1/session-02
+          - file: module-1/session-03
+          - file: module-1/session-04
+      - file: module-2/index
+        sections:
+          - file: module-2/session-05
+          - file: module-2/session-06
+          - file: module-2/session-07
+          - file: module-2/session-08
+          - file: module-2/session-09
+      - file: module-3/index
+        sections:
+          - file: module-3/session-10
+          - file: module-3/session-11
+          - file: module-3/session-12
+          - file: module-3/session-13
+          - file: module-3/session-14
+          - file: module-3/session-15
+      - file: module-4/index
+        sections:
+          - file: module-4/session-16
+          - file: module-4/session-17
+          - file: module-4/session-18
+          - file: module-4/session-19
+          - file: module-4/session-20
+      - file: module-5/index
+        sections:
+          - file: module-5/session-21
+          - file: module-5/session-22
+          - file: module-5/session-23
+          - file: module-5/session-24
+          - file: module-5/session-25
+          - file: module-5/session-26
+          - file: module-5/session-27
+      - file: module-6/index
+        sections:
+          - file: module-6/session-28
+          - file: module-6/session-29
+          - file: module-6/session-30
+          - file: module-6/session-31
+          - file: module-6/session-32
+      - file: module-7/index
+        sections:
+          - file: module-7/session-33
+          - file: module-7/session-34
+          - file: module-7/session-35
+          - file: module-7/session-36
+          - file: module-7/session-37
+          - file: module-7/session-38
+          - file: module-7/session-39
+          - file: module-7/session-40
+  - caption: Reference
+    chapters:
+      - file: notation
+      - file: references

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="280" height="130" rx="12" fill="#0b3a5b"/>
+<text x="20" y="40" fill="#fff" font-size="27" font-weight="700">Modern Power</text>
+<text x="20" y="66" fill="#fff" font-size="19">Systems Engineering</text>
+<path d="M20 100 q 20 -30 40 0 t 40 0 t 40 0 t 40 0 t 40 0 t 40 0" fill="none" stroke="#ffb547" stroke-width="4" stroke-linecap="round"/>
+</svg>

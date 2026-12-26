@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="5" y="15" width="150" height="80" rx="8" fill="#0f5c8c"/><text x="80" y="50" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">Generation</text><text x="80" y="75" text-anchor="middle" fill="#fff" font-size="16">5–34.5 kV</text>
+<path d="M159 55H179" stroke="#6b7a89" stroke-width="4"/><path d="M177 48L187 55L177 62Z" fill="#6b7a89"/>
+<rect x="190" y="15" width="150" height="80" rx="8" fill="#b4431f"/><text x="265" y="50" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">Transmission</text><text x="265" y="75" text-anchor="middle" fill="#fff" font-size="16">115–765 kV</text>
+<path d="M344 55H364" stroke="#6b7a89" stroke-width="4"/><path d="M362 48L372 55L362 62Z" fill="#6b7a89"/>
+<rect x="375" y="15" width="150" height="80" rx="8" fill="#8a5a00"/><text x="450" y="50" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">Subtransmission</text><text x="450" y="75" text-anchor="middle" fill="#fff" font-size="16">34–69 kV</text>
+<path d="M529 55H549" stroke="#6b7a89" stroke-width="4"/><path d="M547 48L557 55L547 62Z" fill="#6b7a89"/>
+<rect x="560" y="15" width="150" height="80" rx="8" fill="#2d6b3f"/><text x="635" y="50" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">Distribution</text><text x="635" y="75" text-anchor="middle" fill="#fff" font-size="16">below 34 kV</text>
+<path d="M714 55H734" stroke="#6b7a89" stroke-width="4"/><path d="M732 48L742 55L732 62Z" fill="#6b7a89"/>
+<rect x="745" y="15" width="150" height="80" rx="8" fill="#5b4a8a"/><text x="820" y="50" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">Customer</text><text x="820" y="75" text-anchor="middle" fill="#fff" font-size="16">end use</text>
+</svg>

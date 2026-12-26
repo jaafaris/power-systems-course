@@ -1,0 +1,8 @@
+_build/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+CLAUDE.md
+.claude/
+sources/

@@ -17,7 +17,7 @@ kernelspec:
 :class: important
 This project uses all four sessions of Module I:
 
-- [Session 1](session-01.md): generation, network structure, transmission limits, power transfer, frequency and security.
+- [Session 1](session-01.md): components, power, line models, power flow between buses and frequency. The two optional pages on [generation](../reference/generation.md) and [network structure](../reference/network-structure.md) add detail.
 - [Session 2](session-02.md): phasors, and active and reactive power.
 - [Session 3](session-03.md): three-phase systems.
 - [Session 4](session-04.md): per-unit values and single-line diagrams.
@@ -124,9 +124,9 @@ Voltages are line-to-line rms values and powers are three-phase totals. All symb
 
 Before choosing a line, we must know what is at its far end. What is a grid, and where in it does a 1,350 MW plant belong?
 
-The largest unit of a grid is a **synchronous interconnection**: generators and loads joined by AC lines, so that all rotors turn at the same average electrical speed. North America has four: Eastern, Western, Texas and Quebec {cite:p}`nercbal2021`. Each one balances its own power and has its own frequency. Power crosses between them mostly through converter links, which rectify to DC and invert back to AC. A few ties use a **variable-frequency transformer** instead, a rotary transformer whose rotor turns slowly to absorb the difference in frequency. Examples are Langlois, between Quebec and New York {cite:p}`mcnabb2005`, and Laredo, between Texas and Mexico {cite:p}`fairley2007`, each for up to 100 MW. All these ties are small beside 1,350 MW, so our plant must be balanced inside its own interconnection. [Lesson 1.2](session-01/lesson-2.md) derives why a weak AC tie cannot do this job.
+The largest unit of a grid is a **synchronous interconnection**: generators and loads joined by AC lines, so that all rotors turn at the same average electrical speed. North America has four: Eastern, Western, Texas and Quebec {cite:p}`nercbal2021`. Each one balances its own power and has its own frequency. Power crosses between them mostly through converter links, which rectify to DC and invert back to AC. A few ties use a **variable-frequency transformer** instead, a rotary transformer whose rotor turns slowly to absorb the difference in frequency. Examples are Langlois, between Quebec and New York {cite:p}`mcnabb2005`, and Laredo, between Texas and Mexico {cite:p}`fairley2007`, each for up to 100 MW. All these ties are small beside 1,350 MW, so our plant must be balanced inside its own interconnection. The [network structure page](../reference/network-structure.md) derives why a weak AC tie cannot do this job.
 
-Inside an interconnection, the network has two forms. Transmission is **meshed**: most buses are connected by more than one path. Distribution feeders are usually operated as **radial** trees, with one path from source to load. A count explains the difference. A connected network with $n$ buses needs at least $n-1$ branches. With exactly $n-1$ it is a tree, and losing any branch splits it. To survive the loss of any one branch, every bus needs at least two. Each branch has two ends, so the network needs at least $2n/2=n$ branches. This condition is necessary but not sufficient, and it concerns connection only: the surviving paths must also be able to carry the power, and [Lesson 1.2](session-01/lesson-2.md) derives how the power divides among them.
+Inside an interconnection, the network has two forms. Transmission is **meshed**: most buses are connected by more than one path. Distribution feeders are usually operated as **radial** trees, with one path from source to load. A count explains the difference. A connected network with $n$ buses needs at least $n-1$ branches. With exactly $n-1$ it is a tree, and losing any branch splits it. To survive the loss of any one branch, every bus needs at least two. Each branch has two ends, so the network needs at least $2n/2=n$ branches. This condition is necessary but not sufficient, and it concerns connection only: the surviving paths must also be able to carry the power, and the [network structure page](../reference/network-structure.md) derives how the power divides among them.
 
 Loops have a price beyond the extra lines. Parallel paths lower the impedance seen from a fault, so the fault current is higher (Session 16). It also arrives from both sides, so simple overcurrent relays no longer find the fault (Sessions 19 and 20). It is worth paying where one line serves a region, and usually not for a single feeder.
 
@@ -153,7 +153,7 @@ A 1,350 MW plant belongs at the transmission level. At a generator voltage of 22
 
 The step-up transformer stands in a substation, where the network changes voltage, topology or both. A substation has four jobs. Transformers connect voltage levels. Circuit breakers isolate a faulted element and leave the rest in service. Tap changers, capacitors and reactors adjust voltage and reactive power locally, for a reason that Section P.3 will give. Instrument transformers feed the relays and the control center (Sessions 18 and 28).
 
-Lines meet at substations, so one substation fault can remove several of them. How many depends on the bus scheme; [Lesson 1.2](session-01/lesson-2.md) compares the five main schemes.
+Lines meet at substations, so one substation fault can remove several of them. How many depends on the bus scheme; the [network structure page](../reference/network-structure.md) compares the five main schemes.
 
 ---
 
@@ -400,7 +400,7 @@ A line has three limits. The **thermal limit** protects the metal and the cleara
 
 One assumption changes here. Section P.3 held both end voltages. Now we hold only the plant end, at 1.0 pu, and assume **no reactive support at the grid end**: the line delivers active power alone, and the voltage there falls as it must. We also include the line's capacitance.
 
-{numref}`fig-loadability` shows all three. The vertical axis uses the **surge impedance loading** $P_\text{SIL}$, the load at which a line generates exactly the reactive power it absorbs. The Study part derives it, together with the curves.
+{numref}`fig-loadability` shows all three. The vertical axis uses the **surge impedance loading** $P_\text{SIL}$, the load at which a line generates exactly the reactive power it absorbs ([Lesson 1.3](session-01/lesson-3.md)). The Study part derives it, together with the curves.
 
 ```{code-cell} ipython3
 ---

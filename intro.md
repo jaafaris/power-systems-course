@@ -42,7 +42,7 @@ Every session follows the same 60-minute structure.
 | Worked examples or simulations | 15 |
 | Assessment and key takeaways | 5 |
 
-One test network, the IEEE 9-bus system, runs through the whole course. Its power flow, fault and stability results build into the Session 40 case study.
+Session 1 uses a three-bus system that can be solved by hand. After that, one test network, the IEEE 9-bus system, runs through the course. Its power flow, fault and stability results build into the Session 40 case study.
 
 ## Expected learning outcomes
 

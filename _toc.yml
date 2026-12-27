@@ -14,7 +14,6 @@ parts:
               - file: module-1/session-01/lesson-5
               - file: module-1/session-01/lesson-6
               - file: module-1/session-01/lesson-7
-              - file: module-1/session-01/lesson-8
           - file: module-1/session-02
           - file: module-1/session-03
           - file: module-1/session-04
@@ -70,4 +69,6 @@ parts:
   - caption: Reference
     chapters:
       - file: notation
+      - file: reference/generation
+      - file: reference/network-structure
       - file: references

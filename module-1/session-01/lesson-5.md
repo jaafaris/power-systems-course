@@ -1,4 +1,4 @@
-# 1.5 The path from power plant to home
+# 1.5 Power transfer
 
 **Session 1 · Lesson 5 of 8**
 

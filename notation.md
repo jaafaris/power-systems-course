@@ -6,8 +6,7 @@ One notation is used across the book. New symbols are added here when a session 
 
 - A bar marks a phasor: $\bar V = V e^{j\theta}$. The same letter without a bar is its rms magnitude.
 - An asterisk marks the complex conjugate.
-- Session 1 uses simple two-wire circuits, where $V$ is the voltage between the two wires.
-- From Session 3 on, voltages are line-to-line rms values and powers are three-phase totals, unless stated otherwise.
+- Voltages are line-to-line rms values and powers are three-phase totals, unless stated otherwise.
 - Angles in equations are in radians. Text may quote degrees.
 - Reactive power is positive when an inductive load absorbs it.
 - $\Delta$ marks a change from an operating point. The subscript 0 marks the nominal or initial value.
@@ -22,8 +21,6 @@ One notation is used across the book. New symbols are added here when a session 
 | $P$, $Q$ | Active and reactive power, three-phase | MW, Mvar |
 | $\bar S$ | Complex power, $\bar S = P + jQ$ | MVA |
 | $\cos\varphi$ | Power factor | – |
-| $E$ | Electrical energy | J, kWh |
-| $t$ | Time | s, h |
 | $\theta_i$ | Voltage angle at bus $i$ | rad |
 | $\delta$ | Angle difference across a line, $\delta = \theta_1 - \theta_2$ | rad |
 | $R$, $X$ | Series resistance and reactance per phase | Ω |
@@ -66,6 +63,27 @@ One notation is used across the book. New symbols are added here when a session 
 | $K_v$, $K_d$ | Converter gains: virtual inertia and fast droop | s, pu |
 
 The symbol $R$ is reserved for resistance, so droop carries the subscript g. Many books write droop as $R$.
+
+## Energy conversion
+
+These symbols are used in Lesson 1.1. Where a letter also appears in another table, the meaning here holds only in that lesson.
+
+| Symbol | Meaning | Unit |
+|---|---|---|
+| $\eta$ | Efficiency | – |
+| $HR$ | Heat rate, fuel heat per unit of electrical energy | kJ/kWh, Btu/kWh |
+| $q$, $w$ | Heat and work per mass of working fluid | kJ/kg |
+| $h_i$, $s_i$, $T_i$ | Specific enthalpy, specific entropy and temperature at state $i$ | kJ/kg, kJ/(kg·K), K |
+| $r_p$ | Pressure ratio of a gas turbine | – |
+| $\gamma$ | Ratio of specific heats | – |
+| $\rho$ | Density of air or water | kg/m³ |
+| $Q_w$, $h$ | Volume flow and net head of a hydro turbine | m³/s, m |
+| $T_w$ | Water starting time | s |
+| $A$, $v$ | Swept area of a rotor and wind speed | m², m/s |
+| $C_p$, $a$, $\lambda$ | Power coefficient, axial induction factor, tip-speed ratio | – |
+| $G$, $T_c$, $\gamma_P$ | Irradiance, cell temperature, power temperature coefficient | W/m², °C, 1/°C |
+| $n_s$, $p$ | Synchronous speed and number of poles | r/min, – |
+| $CF$ | Capacity factor | – |
 
 ## Economics
 

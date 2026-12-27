@@ -1,4 +1,4 @@
-# 1.8 Practice lab: a small power system in Python
+# 1.8 Computation lab
 
 **Session 1 · Lesson 8 of 8**
 

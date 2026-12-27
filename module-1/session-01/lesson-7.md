@@ -1,4 +1,4 @@
-# 1.7 When something fails: limits and spare lines
+# 1.7 Control and security
 
 **Session 1 · Lesson 7 of 8**
 

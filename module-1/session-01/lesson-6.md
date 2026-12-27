@@ -1,4 +1,4 @@
-# 1.6 Keeping the balance: spinning machines, stored energy, frequency
+# 1.6 Energy balance and frequency
 
 **Session 1 · Lesson 6 of 8**
 

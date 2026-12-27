@@ -1,4 +1,4 @@
-# 1.4 Why AC: what a transformer does
+# 1.4 Transmission
 
 **Session 1 · Lesson 4 of 8**
 
